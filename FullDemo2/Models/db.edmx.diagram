@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="2822a9bfebef4ef9acdfeb62ab74f363" Name="Diagram1">
+        <EntityTypeShape EntityType="FullDemo2Model.Category" Width="1.5" PointX="0.75" PointY="2.375" />
+        <EntityTypeShape EntityType="FullDemo2Model.DeliveryPoint" Width="1.5" PointX="0.75" PointY="16.75" />
+        <EntityTypeShape EntityType="FullDemo2Model.Manufacture" Width="1.5" PointX="0.75" PointY="5.5" />
+        <EntityTypeShape EntityType="FullDemo2Model.Measure" Width="1.5" PointX="0.75" PointY="7.875" />
+        <EntityTypeShape EntityType="FullDemo2Model.Order" Width="1.5" PointX="3" PointY="15.625" />
+        <EntityTypeShape EntityType="FullDemo2Model.OrderItem" Width="1.5" PointX="5.25" PointY="2.125" />
+        <EntityTypeShape EntityType="FullDemo2Model.Product" Width="1.5" PointX="3" PointY="1" />
+        <EntityTypeShape EntityType="FullDemo2Model.Role" Width="1.5" PointX="1.5" PointY="19.875" />
+        <EntityTypeShape EntityType="FullDemo2Model.StatusOrder" Width="1.5" PointX="0.75" PointY="22.625" />
+        <EntityTypeShape EntityType="FullDemo2Model.Supplier" Width="1.5" PointX="0.75" PointY="10.25" />
+        <EntityTypeShape EntityType="FullDemo2Model.sysdiagrams" Width="1.5" PointX="5.75" PointY="5.75" />
+        <EntityTypeShape EntityType="FullDemo2Model.User" Width="1.5" PointX="0.75" PointY="13.25" />
+        <AssociationConnector Association="FullDemo2Model.FK_Product_Category" />
+        <AssociationConnector Association="FullDemo2Model.FK_Order_DeliveryPoint" />
+        <AssociationConnector Association="FullDemo2Model.FK_Product_Manufacture" />
+        <AssociationConnector Association="FullDemo2Model.FK_Product_Measure" />
+        <AssociationConnector Association="FullDemo2Model.FK_Order_StatusOrder" />
+        <AssociationConnector Association="FullDemo2Model.FK_Order_User" />
+        <AssociationConnector Association="FullDemo2Model.FK_OrderItem_Order" />
+        <AssociationConnector Association="FullDemo2Model.FK_OrderItem_Product" />
+        <AssociationConnector Association="FullDemo2Model.FK_Product_Supplier" />
+        <AssociationConnector Association="FullDemo2Model.FK_User_Role" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

@@ -1,0 +1,93 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\source\\repos\\FullDemo2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{67519168-48F3-4646-89A6-02695FAEA95B}|FullDemo2\\FullDemo2.csproj|c:\\users\\user\\source\\repos\\fulldemo2\\fulldemo2\\pages\\manager\\pages\\orderpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{67519168-48F3-4646-89A6-02695FAEA95B}|FullDemo2\\FullDemo2.csproj|solutionrelative:fulldemo2\\pages\\manager\\pages\\orderpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67519168-48F3-4646-89A6-02695FAEA95B}|FullDemo2\\FullDemo2.csproj|c:\\users\\user\\source\\repos\\fulldemo2\\fulldemo2\\pages\\client\\pages\\orderpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{67519168-48F3-4646-89A6-02695FAEA95B}|FullDemo2\\FullDemo2.csproj|solutionrelative:fulldemo2\\pages\\client\\pages\\orderpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67519168-48F3-4646-89A6-02695FAEA95B}|FullDemo2\\FullDemo2.csproj|c:\\users\\user\\source\\repos\\fulldemo2\\fulldemo2\\pages\\admin\\pages\\orderpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{67519168-48F3-4646-89A6-02695FAEA95B}|FullDemo2\\FullDemo2.csproj|solutionrelative:fulldemo2\\pages\\admin\\pages\\orderpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67519168-48F3-4646-89A6-02695FAEA95B}|FullDemo2\\FullDemo2.csproj|c:\\users\\user\\source\\repos\\fulldemo2\\fulldemo2\\partial\\deliverypoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67519168-48F3-4646-89A6-02695FAEA95B}|FullDemo2\\FullDemo2.csproj|solutionrelative:fulldemo2\\partial\\deliverypoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 401,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c6f34f0d-7ae5-4f3a-be61-fe0c21ae9eb8}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DeliveryPoint.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\FullDemo2\\FullDemo2\\Partial\\DeliveryPoint.cs",
+              "RelativeDocumentMoniker": "FullDemo2\\Partial\\DeliveryPoint.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\FullDemo2\\FullDemo2\\Partial\\DeliveryPoint.cs",
+              "RelativeToolTip": "FullDemo2\\Partial\\DeliveryPoint.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T18:45:44.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrderPage.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\FullDemo2\\FullDemo2\\Pages\\Admin\\Pages\\OrderPage.xaml",
+              "RelativeDocumentMoniker": "FullDemo2\\Pages\\Admin\\Pages\\OrderPage.xaml",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\FullDemo2\\FullDemo2\\Pages\\Admin\\Pages\\OrderPage.xaml",
+              "RelativeToolTip": "FullDemo2\\Pages\\Admin\\Pages\\OrderPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-05T18:43:54.346Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrderPage.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\FullDemo2\\FullDemo2\\Pages\\Client\\Pages\\OrderPage.xaml",
+              "RelativeDocumentMoniker": "FullDemo2\\Pages\\Client\\Pages\\OrderPage.xaml",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\FullDemo2\\FullDemo2\\Pages\\Client\\Pages\\OrderPage.xaml",
+              "RelativeToolTip": "FullDemo2\\Pages\\Client\\Pages\\OrderPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-05T18:43:38.4Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrderPage.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\FullDemo2\\FullDemo2\\Pages\\Manager\\Pages\\OrderPage.xaml",
+              "RelativeDocumentMoniker": "FullDemo2\\Pages\\Manager\\Pages\\OrderPage.xaml",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\FullDemo2\\FullDemo2\\Pages\\Manager\\Pages\\OrderPage.xaml",
+              "RelativeToolTip": "FullDemo2\\Pages\\Manager\\Pages\\OrderPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-05T18:43:02.849Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
